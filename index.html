@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#070a14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="Grim Colony - build and grow a mining colony on an asteroid.">
+<title>Grim Colony</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div class="res" id="r-ore">
+      <div class="top"><span class="dot" style="background:var(--ore)"></span><b class="v">0</b><small class="cap"></small></div>
+      <div class="rate">+0/s</div>
+    </div>
+    <div class="res" id="r-cr">
+      <div class="top"><span class="dot" style="background:var(--cr)"></span><b class="v">0</b><small class="cap"></small></div>
+      <div class="rate">+0/s</div>
+    </div>
+    <div class="res" id="r-pw">
+      <div class="top"><span class="bolt">⚡</span><b class="v">0</b><small class="cap"></small></div>
+      <div class="rate">power</div>
+    </div>
+    <div class="res" id="r-col">
+      <div class="top"><span class="dot" style="background:var(--col)"></span><b class="v">0</b></div>
+      <div class="rate">+0%</div>
+    </div>
+    <button id="btn-menu" aria-label="Menu">☰</button>
+  </header>
+  <div id="goal"><span class="gl">GOAL</span><span class="gt"></span><span class="gp"></span></div>
+  <main id="stage">
+    <canvas id="cv"></canvas>
+    <div id="toast"></div>
+  </main>
+  <section id="sheet">
+    <div class="grab"></div>
+    <div id="sheet-head"><h2 id="sheet-title"></h2><button id="sheet-close" aria-label="Close">✕</button></div>
+    <div id="sheet-body" class="sheet-body"></div>
+  </section>
+</div>
+<div id="modal" hidden>
+  <div class="modal-box">
+    <h2 id="modal-title"></h2>
+    <div id="modal-body"></div>
+    <div id="modal-btns"></div>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
